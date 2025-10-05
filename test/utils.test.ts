@@ -9,6 +9,11 @@ import {
 } from '@/utils';
 
 describe('Tests utils', () => {
+  test('number is within range', () => {
+    expect(5).toBeWithinRange(3, 5);
+    expect(10).not.toBeWithinRange(3, 5);
+  });
+
   describe('arrayUpdate', () => {
     it('should return an updated array', () => {
       const array = [1, 2, 3];
